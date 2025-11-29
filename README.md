@@ -15,7 +15,7 @@ A complete workflow for spec-first development where specifications are the sour
 
 ```bash
 # Copy this kit to your project
-cp -r spec-first-kit/* your-project/
+cp -r spec-first-kit/. your-project/
 
 # Initialize git
 cd your-project
